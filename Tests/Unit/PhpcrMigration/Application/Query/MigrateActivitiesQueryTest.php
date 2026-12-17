@@ -18,11 +18,11 @@ use PHPUnit\Framework\Attributes\CoversClass;
 use PHPUnit\Framework\TestCase;
 use Prophecy\Argument;
 use Prophecy\PhpUnit\ProphecyTrait;
-use Sulu\Bundle\PhpcrMigrationBundle\PhpcrMigration\Application\Query\MigrateActivitySecurityContextsQuery;
+use Sulu\Bundle\PhpcrMigrationBundle\PhpcrMigration\Application\Query\MigrateActivitiesQuery;
 use Sulu\Bundle\PhpcrMigrationBundle\PhpcrMigration\Application\Repository\EntityRepositoryInterface;
 
-#[CoversClass(MigrateActivitySecurityContextsQuery::class)]
-final class MigrateActivitySecurityContextsQueryTest extends TestCase
+#[CoversClass(MigrateActivitiesQuery::class)]
+final class MigrateActivitiesQueryTest extends TestCase
 {
     use ProphecyTrait;
 
@@ -32,7 +32,7 @@ final class MigrateActivitySecurityContextsQueryTest extends TestCase
         $repository = $this->prophesize(EntityRepositoryInterface::class);
         $repository->tableExists('ac_activities')->willReturn(false);
 
-        $query = new MigrateActivitySecurityContextsQuery($repository->reveal());
+        $query = new MigrateActivitiesQuery($repository->reveal());
         $query->execute($connection->reveal());
 
         $connection->executeStatement(Argument::cetera())->shouldNotHaveBeenCalled();

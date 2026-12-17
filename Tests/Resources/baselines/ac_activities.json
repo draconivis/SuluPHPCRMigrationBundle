@@ -32,7 +32,7 @@
         "resourceTitleLocale": "de",
         "resourceWebspaceKey": "website",
         "timestamp": "2025-12-09 09:37:45",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": ""
     },
     {
@@ -68,7 +68,7 @@
         "resourceTitleLocale": "en",
         "resourceWebspaceKey": "website",
         "timestamp": "2025-12-09 09:37:45",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": ""
     },
     {
@@ -302,7 +302,7 @@
         "resourceTitleLocale": "de",
         "resourceWebspaceKey": "website",
         "timestamp": "2025-12-09 10:33:53",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": 1
     },
     {
@@ -338,7 +338,7 @@
         "resourceTitleLocale": "de",
         "resourceWebspaceKey": "website",
         "timestamp": "2025-12-09 10:34:47",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": 1
     },
     {
@@ -788,7 +788,7 @@
         "resourceTitleLocale": "de",
         "resourceWebspaceKey": "website",
         "timestamp": "2025-12-09 10:39:07",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": 1
     },
     {
@@ -824,7 +824,7 @@
         "resourceTitleLocale": "de",
         "resourceWebspaceKey": "website",
         "timestamp": "2025-12-09 10:39:27",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": 1
     },
     {
@@ -860,7 +860,7 @@
         "resourceTitleLocale": "de",
         "resourceWebspaceKey": "website",
         "timestamp": "2025-12-09 10:40:07",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": 1
     },
     {
@@ -896,7 +896,7 @@
         "resourceTitleLocale": "de",
         "resourceWebspaceKey": "website",
         "timestamp": "2025-12-09 10:40:27",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": 1
     },
     {
@@ -955,7 +955,7 @@
         "resourceTitleLocale": "de",
         "resourceWebspaceKey": "website",
         "timestamp": "2025-12-09 10:42:15",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": 1
     },
     {
@@ -1011,7 +1011,7 @@
         "resourceTitleLocale": "en",
         "resourceWebspaceKey": "website",
         "timestamp": "2025-12-09 10:42:27",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": 1
     },
     {
@@ -1047,7 +1047,7 @@
         "resourceTitleLocale": "de",
         "resourceWebspaceKey": "website",
         "timestamp": "2025-12-09 10:42:38",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": 1
     },
     {
@@ -1121,7 +1121,7 @@
         "resourceTitleLocale": "en",
         "resourceWebspaceKey": "website",
         "timestamp": "2025-12-09 10:42:51",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": 1
     },
     {
@@ -1157,7 +1157,7 @@
         "resourceTitleLocale": "en",
         "resourceWebspaceKey": "website",
         "timestamp": "2025-12-09 10:43:07",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": 1
     },
     {
@@ -1193,7 +1193,7 @@
         "resourceTitleLocale": "en",
         "resourceWebspaceKey": "website",
         "timestamp": "2025-12-09 10:43:40",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": 1
     },
     {
@@ -1229,7 +1229,7 @@
         "resourceTitleLocale": "en",
         "resourceWebspaceKey": "website",
         "timestamp": "2025-12-09 10:43:47",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": 1
     },
     {
@@ -1303,7 +1303,7 @@
         "resourceTitleLocale": "de",
         "resourceWebspaceKey": "website",
         "timestamp": "2025-12-09 10:44:10",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": 1
     },
     {
@@ -1339,7 +1339,7 @@
         "resourceTitleLocale": "de",
         "resourceWebspaceKey": "website",
         "timestamp": "2025-12-09 10:44:29",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": 1
     },
     {
@@ -1375,7 +1375,7 @@
         "resourceTitleLocale": "de",
         "resourceWebspaceKey": "website",
         "timestamp": "2025-12-09 10:50:39",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": 1
     },
     {
@@ -1411,7 +1411,7 @@
         "resourceTitleLocale": "de",
         "resourceWebspaceKey": "website",
         "timestamp": "2025-12-09 10:52:15",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": 1
     },
     {
@@ -1447,7 +1447,7 @@
         "resourceTitleLocale": "de",
         "resourceWebspaceKey": "website",
         "timestamp": "2025-12-09 10:52:52",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": 1
     },
     {
@@ -1483,7 +1483,7 @@
         "resourceTitleLocale": "de",
         "resourceWebspaceKey": "website",
         "timestamp": "2025-12-09 10:53:04",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": 1
     },
     {
@@ -1537,7 +1537,7 @@
         "resourceTitleLocale": "de",
         "resourceWebspaceKey": "website",
         "timestamp": "2025-12-09 10:53:25",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": 1
     },
     {
@@ -1596,7 +1596,7 @@
         "resourceTitleLocale": "de",
         "resourceWebspaceKey": "website",
         "timestamp": "2025-12-09 10:54:03",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": 1
     },
     {
@@ -1632,7 +1632,7 @@
         "resourceTitleLocale": "en",
         "resourceWebspaceKey": "website",
         "timestamp": "2025-12-09 10:54:13",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": 1
     },
     {
@@ -1808,7 +1808,7 @@
         "resourceTitleLocale": "de",
         "resourceWebspaceKey": "",
         "timestamp": "2025-12-09 15:12:10",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": 1
     },
     {
@@ -1844,7 +1844,7 @@
         "resourceTitleLocale": "de",
         "resourceWebspaceKey": "",
         "timestamp": "2025-12-09 15:12:23",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": 1
     },
     {
@@ -1880,7 +1880,7 @@
         "resourceTitleLocale": "de",
         "resourceWebspaceKey": "",
         "timestamp": "2025-12-09 15:12:53",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": 1
     },
     {
@@ -1916,7 +1916,7 @@
         "resourceTitleLocale": "de",
         "resourceWebspaceKey": "",
         "timestamp": "2025-12-09 15:13:21",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": 1
     },
     {
@@ -1952,7 +1952,7 @@
         "resourceTitleLocale": "de",
         "resourceWebspaceKey": "",
         "timestamp": "2025-12-09 15:13:27",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": 1
     },
     {
@@ -1988,7 +1988,7 @@
         "resourceTitleLocale": "de",
         "resourceWebspaceKey": "",
         "timestamp": "2025-12-09 15:13:36",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": 1
     },
     {
@@ -2024,7 +2024,7 @@
         "resourceTitleLocale": "de",
         "resourceWebspaceKey": "website",
         "timestamp": "2025-12-11 10:49:09",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": 1
     },
     {
@@ -2060,7 +2060,7 @@
         "resourceTitleLocale": "de",
         "resourceWebspaceKey": "website",
         "timestamp": "2025-12-11 22:03:04",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": 1
     },
     {
@@ -2096,7 +2096,7 @@
         "resourceTitleLocale": "de",
         "resourceWebspaceKey": "website",
         "timestamp": "2025-12-11 22:03:17",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": 1
     },
     {
@@ -2132,7 +2132,7 @@
         "resourceTitleLocale": "de",
         "resourceWebspaceKey": "website",
         "timestamp": "2025-12-11 22:03:48",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": 1
     },
     {
@@ -2168,7 +2168,7 @@
         "resourceTitleLocale": "de",
         "resourceWebspaceKey": "website",
         "timestamp": "2025-12-11 22:49:55",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": 1
     },
     {
@@ -2204,7 +2204,7 @@
         "resourceTitleLocale": "de",
         "resourceWebspaceKey": "website",
         "timestamp": "2025-12-11 22:50:06",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": 1
     },
     {
@@ -2240,7 +2240,7 @@
         "resourceTitleLocale": "de",
         "resourceWebspaceKey": "website",
         "timestamp": "2026-03-05 14:51:04",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": 1
     },
     {
@@ -2294,7 +2294,7 @@
         "resourceTitleLocale": "de",
         "resourceWebspaceKey": "",
         "timestamp": "2026-03-05 14:51:33",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": 1
     },
     {
@@ -2366,7 +2366,7 @@
         "resourceTitleLocale": "de",
         "resourceWebspaceKey": "website",
         "timestamp": "2026-03-31 11:43:39",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": 1
     },
     {
@@ -2384,7 +2384,7 @@
         "resourceTitleLocale": "de",
         "resourceWebspaceKey": "website",
         "timestamp": "2026-03-31 11:43:44",
-        "type": "unpublished",
+        "type": "workflow_transition.unpublish",
         "userId": 1
     },
     {
@@ -2438,7 +2438,7 @@
         "resourceTitleLocale": "de",
         "resourceWebspaceKey": "",
         "timestamp": "2026-04-14 07:27:20",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": ""
     },
     {
@@ -2474,7 +2474,7 @@
         "resourceTitleLocale": "en",
         "resourceWebspaceKey": "",
         "timestamp": "2026-04-14 07:27:20",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": ""
     },
     {
@@ -2528,7 +2528,7 @@
         "resourceTitleLocale": "de",
         "resourceWebspaceKey": "website",
         "timestamp": "2026-04-14 07:27:21",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": ""
     },
     {
@@ -2564,7 +2564,7 @@
         "resourceTitleLocale": "de",
         "resourceWebspaceKey": "website",
         "timestamp": "2026-04-14 07:27:21",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": ""
     },
     {
@@ -2600,7 +2600,7 @@
         "resourceTitleLocale": "en",
         "resourceWebspaceKey": "website",
         "timestamp": "2026-04-14 07:27:21",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": ""
     },
     {
@@ -2654,7 +2654,7 @@
         "resourceTitleLocale": "de",
         "resourceWebspaceKey": "",
         "timestamp": "2026-04-14 08:24:00",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": ""
     },
     {
@@ -2690,7 +2690,7 @@
         "resourceTitleLocale": "de",
         "resourceWebspaceKey": "",
         "timestamp": "2026-04-30 08:32:07",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": 1
     },
     {
@@ -2726,7 +2726,7 @@
         "resourceTitleLocale": "de",
         "resourceWebspaceKey": "website_2",
         "timestamp": "2026-05-08 00:11:13",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": ""
     },
     {
@@ -2762,7 +2762,7 @@
         "resourceTitleLocale": "en",
         "resourceWebspaceKey": "website_2",
         "timestamp": "2026-05-08 00:11:13",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": ""
     },
     {
@@ -2798,7 +2798,7 @@
         "resourceTitleLocale": "en",
         "resourceWebspaceKey": "",
         "timestamp": "2026-05-08 00:11:15",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": ""
     },
     {
@@ -2834,7 +2834,7 @@
         "resourceTitleLocale": "en",
         "resourceWebspaceKey": "website",
         "timestamp": "2026-05-08 00:11:15",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": ""
     },
     {
@@ -2870,7 +2870,7 @@
         "resourceTitleLocale": "de",
         "resourceWebspaceKey": "website",
         "timestamp": "2026-05-08 00:11:16",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": ""
     },
     {
@@ -2942,7 +2942,7 @@
         "resourceTitleLocale": "en",
         "resourceWebspaceKey": "website",
         "timestamp": "2026-05-18 10:17:44",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": ""
     },
     {
@@ -2978,7 +2978,7 @@
         "resourceTitleLocale": "en",
         "resourceWebspaceKey": "website",
         "timestamp": "2026-05-19 10:01:27",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": ""
     },
     {
@@ -3014,7 +3014,7 @@
         "resourceTitleLocale": "en",
         "resourceWebspaceKey": "website",
         "timestamp": "2026-06-05 08:02:49",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": ""
     },
     {
@@ -3050,7 +3050,7 @@
         "resourceTitleLocale": "de",
         "resourceWebspaceKey": "website",
         "timestamp": "2026-06-05 08:02:49",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": ""
     },
     {
@@ -3086,7 +3086,7 @@
         "resourceTitleLocale": "de",
         "resourceWebspaceKey": "website",
         "timestamp": "2026-06-11 20:57:49",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": ""
     },
     {
@@ -3122,7 +3122,7 @@
         "resourceTitleLocale": "en",
         "resourceWebspaceKey": "website",
         "timestamp": "2026-06-11 20:57:49",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": ""
     },
     {
@@ -3158,7 +3158,7 @@
         "resourceTitleLocale": "en",
         "resourceWebspaceKey": "website",
         "timestamp": "2026-08-28 08:40:57",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": ""
     },
     {
@@ -3230,7 +3230,7 @@
         "resourceTitleLocale": "en",
         "resourceWebspaceKey": "website",
         "timestamp": "2026-10-01 12:01:10",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": ""
     },
     {
@@ -3266,7 +3266,7 @@
         "resourceTitleLocale": "en",
         "resourceWebspaceKey": "website",
         "timestamp": "2026-10-01 14:58:25",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": ""
     },
     {
@@ -3302,7 +3302,7 @@
         "resourceTitleLocale": "en",
         "resourceWebspaceKey": "website",
         "timestamp": "2026-10-01 14:58:25",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": ""
     },
     {
@@ -3356,7 +3356,7 @@
         "resourceTitleLocale": "en",
         "resourceWebspaceKey": "website",
         "timestamp": "2026-10-14 07:21:29",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": ""
     },
     {
@@ -3410,7 +3410,7 @@
         "resourceTitleLocale": "en",
         "resourceWebspaceKey": "website",
         "timestamp": "2026-10-15 09:23:44",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": ""
     },
     {
@@ -3482,7 +3482,7 @@
         "resourceTitleLocale": "en",
         "resourceWebspaceKey": "website",
         "timestamp": "2026-10-15 09:23:45",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": ""
     },
     {
@@ -3518,7 +3518,7 @@
         "resourceTitleLocale": "en",
         "resourceWebspaceKey": "website",
         "timestamp": "2026-10-19 08:09:38",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": ""
     },
     {
@@ -3554,7 +3554,7 @@
         "resourceTitleLocale": "en",
         "resourceWebspaceKey": "website",
         "timestamp": "2026-10-19 08:09:38",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": ""
     },
     {
@@ -3608,7 +3608,7 @@
         "resourceTitleLocale": "en",
         "resourceWebspaceKey": "website",
         "timestamp": "2026-10-27 07:55:26",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": ""
     },
     {
@@ -3644,7 +3644,7 @@
         "resourceTitleLocale": "en",
         "resourceWebspaceKey": "website",
         "timestamp": "2026-11-04 10:19:01",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": ""
     },
     {
@@ -3680,7 +3680,7 @@
         "resourceTitleLocale": "de",
         "resourceWebspaceKey": "",
         "timestamp": "2026-11-19 13:20:08",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": ""
     },
     {
@@ -3716,7 +3716,7 @@
         "resourceTitleLocale": "en",
         "resourceWebspaceKey": "",
         "timestamp": "2026-11-19 13:20:08",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": ""
     },
     {
@@ -3752,7 +3752,7 @@
         "resourceTitleLocale": "en",
         "resourceWebspaceKey": "",
         "timestamp": "2026-11-19 13:20:08",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": ""
     },
     {
@@ -3788,7 +3788,7 @@
         "resourceTitleLocale": "en",
         "resourceWebspaceKey": "",
         "timestamp": "2026-11-19 13:20:08",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": ""
     },
     {
@@ -3824,7 +3824,7 @@
         "resourceTitleLocale": "de",
         "resourceWebspaceKey": "website",
         "timestamp": "2026-11-19 13:20:08",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": ""
     },
     {
@@ -3860,7 +3860,7 @@
         "resourceTitleLocale": "en",
         "resourceWebspaceKey": "website",
         "timestamp": "2026-11-19 13:20:08",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": ""
     },
     {
@@ -3896,7 +3896,7 @@
         "resourceTitleLocale": "en",
         "resourceWebspaceKey": "website",
         "timestamp": "2026-11-19 13:20:09",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": ""
     },
     {
@@ -3932,7 +3932,7 @@
         "resourceTitleLocale": "en",
         "resourceWebspaceKey": "website",
         "timestamp": "2026-11-19 13:20:09",
-        "type": "published",
+        "type": "workflow_transition.publish",
         "userId": ""
     }
 ]
